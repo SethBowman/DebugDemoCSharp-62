@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\bin\Debug\net9.0\DebugDemoCSharp-62.exe
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\bin\Debug\net9.0\DebugDemoCSharp-62.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\bin\Debug\net9.0\DebugDemoCSharp-62.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\bin\Debug\net9.0\DebugDemoCSharp-62.dll
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\bin\Debug\net9.0\DebugDemoCSharp-62.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.dll
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\refint\DebugDemoCSharp-62.dll
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\DebugDemoCSharp-62.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\DebugDemoCSharp-62\DebugDemoCSharp-62\obj\Debug\net9.0\ref\DebugDemoCSharp-62.dll
